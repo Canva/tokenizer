@@ -1,13 +1,13 @@
 module github.com/Canva/tokenizer
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/emirpasic/gods v1.12.0
 	github.com/rivo/uniseg v0.1.0
 	github.com/schollz/progressbar/v2 v2.15.0
 	github.com/sugarme/regexpset v0.0.0-20200920021344-4d4ec8eaf93c
-	golang.org/x/text v0.10.0
+	golang.org/x/text v0.39.0
 )
 
 require (
